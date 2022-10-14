@@ -1,5 +1,8 @@
 ## User Interface Mockups
 
-<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FvznJorpJzkLo0hcvAzDXBB%2FStoryboard%3Fnode-id%3D0%253A1" allowfullscreen></iframe>
+<img width="1198" alt="Screen Shot 2022-10-14 at 3 09 32 PM" src="https://user-images.githubusercontent.com/66289290/195944475-c181f401-9d52-489c-997b-bf6b36032f8e.png">
+
+[Link to Original](https://www.figma.com/file/IQKcfRlXPCu4CW4bmoUuWv/Snack-Overflow?node-id=0%3A1)
 
 ## Storyboard Sequences
+
