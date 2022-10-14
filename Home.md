@@ -21,5 +21,8 @@ Hitarth | hitarth
 
 # Project Milestones
 * Part 1
-    * Team
+   * [Team](https://github.com/CMPUT301F22T22/SnackOverflow/blob/master/doc/team.txt)
 * Part 2
+   * Product Backlog
+   * User Interface Mockups and Storyboard Sequences
+   *  Object-Oriented Analysis: CRC cards
