@@ -39,5 +39,33 @@
 
 <img width="1273" alt="Screen Shot 2022-10-14 at 3 50 58 PM" src="https://user-images.githubusercontent.com/66292885/195949696-bd6570ab-ee26-4b24-bf15-656130da4b3a.png">
 
+<img width="1276" alt="Screen Shot 2022-10-14 at 3 52 37 PM" src="https://user-images.githubusercontent.com/66289290/195949894-40e18fd1-5e52-4be0-b774-52452e9f6220.png">
+
+<img width="1276" alt="Screen Shot 2022-10-14 at 3 52 51 PM" src="https://user-images.githubusercontent.com/66289290/195949910-26dd64df-b143-49c0-9776-6c77771e28ca.png">
+
+<img width="1282" alt="Screen Shot 2022-10-14 at 3 53 06 PM" src="https://user-images.githubusercontent.com/66289290/195949916-e381774d-2476-4bd7-a2e5-523d8b2e08f5.png">
+
+<img width="1273" alt="Screen Shot 2022-10-14 at 3 53 21 PM" src="https://user-images.githubusercontent.com/66289290/195949920-99c5f7d5-f19b-4c65-8dca-2d506b44a062.png">
+
+<img width="1281" alt="Screen Shot 2022-10-14 at 3 53 33 PM" src="https://user-images.githubusercontent.com/66289290/195949941-69f443fe-3463-4547-99dc-c17ab7bd91e7.png">
+
+<img width="1279" alt="Screen Shot 2022-10-14 at 3 53 48 PM 1" src="https://user-images.githubusercontent.com/66289290/195949945-f3b5a6e4-73a2-4553-b8a1-99bfd73543ad.png">
+
+<img width="1279" alt="Screen Shot 2022-10-14 at 3 53 48 PM" src="https://user-images.githubusercontent.com/66289290/195949950-a39bfe26-bf7e-47ac-ad61-6392d7b52c9a.png">
+
+<img width="1281" alt="Screen Shot 2022-10-14 at 3 54 01 PM" src="https://user-images.githubusercontent.com/66289290/195949951-ae4deea4-a62c-476c-947c-522a50d5bb33.png">
+
+### In progress item screenshots
+
+<img width="1278" alt="Screen Shot 2022-10-14 at 3 54 31 PM" src="https://user-images.githubusercontent.com/66289290/195949977-eb9c086c-0650-41ea-9330-f57cf8b5a899.png">
+
+<img width="1278" alt="Screen Shot 2022-10-14 at 3 54 31 PM 1" src="https://user-images.githubusercontent.com/66289290/195949988-2642ba5e-e828-496a-a073-31fbabbb7e08.png">
+
+<img width="1271" alt="Screen Shot 2022-10-14 at 3 54 44 PM" src="https://user-images.githubusercontent.com/66289290/195949991-b3216b5c-3288-400f-8fbd-665fbdea21a9.png">
+
+<img width="1276" alt="Screen Shot 2022-10-14 at 3 54 59 PM" src="https://user-images.githubusercontent.com/66289290/195949997-19f7c478-4a01-41aa-bc0e-e747696ad1e1.png">
+
+
+
 
 
