@@ -1,6 +1,7 @@
 Welcome to the SnackOverflow wiki!
 
 # Members
+
 <html>
 <body>
 <!--StartFragment-->
@@ -17,3 +18,8 @@ Hitarth | hitarth
 <!--EndFragment-->
 </body>
 </html>
+
+# Project Milestones
+* Part 1
+    * Team
+* Part 2
