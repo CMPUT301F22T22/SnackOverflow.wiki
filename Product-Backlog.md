@@ -57,8 +57,6 @@
 
 ### In progress item screenshots
 
-<img width="1278" alt="Screen Shot 2022-10-14 at 3 54 31 PM" src="https://user-images.githubusercontent.com/66289290/195949977-eb9c086c-0650-41ea-9330-f57cf8b5a899.png">
-
 <img width="1278" alt="Screen Shot 2022-10-14 at 3 54 31 PM 1" src="https://user-images.githubusercontent.com/66289290/195949988-2642ba5e-e828-496a-a073-31fbabbb7e08.png">
 
 <img width="1271" alt="Screen Shot 2022-10-14 at 3 54 44 PM" src="https://user-images.githubusercontent.com/66289290/195949991-b3216b5c-3288-400f-8fbd-665fbdea21a9.png">
