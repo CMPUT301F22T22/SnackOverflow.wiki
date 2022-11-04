@@ -1,4 +1,4 @@
-_**Date:**_ October 7, 2022 (Friday)
+_**Date:**_ October 11, 2022 (Friday)
 # Attendees
 - [x] Bhavnoor Kaur
 - [x] Gokul Sivadasan
@@ -6,6 +6,7 @@ _**Date:**_ October 7, 2022 (Friday)
 - [x] Nidal Naseem
 - [x] Nagham Hesham Mohamed Hassan Eldegwy
 - [x] Raquib Khan Lavani
+- [x] Afiya
 
 # Completed Work
 
