@@ -9,18 +9,12 @@ _**Date:**_ October 7, 2022 (Friday)
 
 # Completed Work
 
-* Discussion on CRC Card - Done 
-  * Classes discussed
-
-* Discussion on UI Mockups and Storyboard - Done
-  * Design decisions - Material UI, nabber with four sections
-
-* Discussion on Product backlog: Done
-  * defined risk levels and story size, discussed all the user stories
+* Finished the CRC Cards First Draft
+* Finished the Figma UI Prototype and Storyboard
+* Finished Product Backlog
 
 # Takeaways: 
 
-* Defined User Stories for all the things to be done for Part 2
-* Team to split up and take on different sections and coordinate through daily stand ups
-* Daily Meeting Time to be in the evening: 8:00 PM
-
+* Need to finish work earlier to avoid last minute rush
+* Work division went well, UI Design and Storyboard was a lot of work, more people were needed on that
+* Will starting planning for the next sprint more realistically
