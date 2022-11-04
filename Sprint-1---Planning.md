@@ -1,4 +1,4 @@
-Date: October 2, 2022
+Date: October 4, 2022
 
 # Attendees
 - [x] Bhavnoor Kaur
@@ -9,7 +9,7 @@ Date: October 2, 2022
 - [x] Raquib Khan Lavani
 
 # Time Frame
-October 3, 2022 - October 9, 2022
+October 5, 2022 - October 11, 2022
 
 # Discussion
 * Start on the Product Backlog by elaborating and discussing about the user stories
