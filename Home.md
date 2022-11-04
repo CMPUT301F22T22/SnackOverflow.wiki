@@ -36,14 +36,12 @@ Hitarth | hitarth
    * Sprint 1
       * [Sprint Planning](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-1---Planning)
       * [Daily Standups](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Daily-Standups---Sprint-1)
-      * Sprint Review
-      * Sprint Retrospective
+      * [Sprint Review & Retrospective](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-1-Review-and-Retrospective)
 
    * Sprint 2
       * Sprint Planning
       * Daily Standups
-      * Sprint Review
-      * Sprint Retrospective
+      * Sprint Review & Retrospective
 
 
 
