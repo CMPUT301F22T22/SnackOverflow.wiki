@@ -15,7 +15,11 @@ October 10, 2022 - October 14, 2022
 
 # Sprint Plan and Assignments
 
-1. Product Backlog: Hitarth, Gokul
-2. UI Mockups: Bhavnoor, Nagham, Nidal
-3. Storyboard: Bhavnoor, Nagham, Nidal, Raquib
-4. CRC Cards: Gokul, Raquib
+1. Product Backlog: 
+   * Hitarth, Gokul
+2. UI Mockups:
+   * Bhavnoor, Nagham, Nidal
+3. Storyboard:
+   * Bhavnoor, Nagham, Nidal, Raquib
+4. CRC Cards:
+   * Gokul, Raquib
