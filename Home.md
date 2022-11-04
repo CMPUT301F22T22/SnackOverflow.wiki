@@ -44,7 +44,7 @@ Hitarth | hitarth
       * [Sprint Review & Retrospective](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-2-Review-&-Retrospective)
 
    * Sprint 3 (October 17, 2022 - October 21, 2022)
-      * [Sprint Planning](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-2-Planning)
+      * [Sprint Planning](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-3-Planning)
       * [Daily Standups](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-2-Daily-Standups)
       * [Sprint Review & Retrospective](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-2-Review-&-Retrospective)
 
