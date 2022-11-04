@@ -12,15 +12,21 @@ Date: October 16, 2022
 October 17, 2022 - October 21, 2022
 
 # Discussion
-* Initialize the Repo and get the basic work started
+* Everyone busy with the midterms this week, most of the work to be done on the weekend
+* Initialize the Repo
+* Start with Ingredient Storage and Recipe functionality
 
 # Sprint Plan and Assignments
 
-1. Product Backlog: 
-   * Hitarth, Gokul
-2. UI Mockups:
-   * Bhavnoor, Nagham, Nidal
-3. Storyboard:
-   * Bhavnoor, Nagham, Nidal, Raquib
-4. CRC Cards:
-   * Gokul, Raquib
+1. Initializing the repo: 
+   * Raquib
+2. Ingredient Class:
+   * Raquib
+3. Ingredient Storage Activity
+   * Bhavnoor
+4. Designing the XML files (layout)
+   * Bhavnoor
+5. Add Ingredient
+   * Raquib
+6. Recipe
+   * Gokul, Nidal, Nagham, Hitarth
