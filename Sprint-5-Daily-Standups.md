@@ -25,27 +25,50 @@
     * Added Modify Recipe Functionality
     * Adding Meal to MealPlan functionality
 
-# October 26, 2022 (Wednesday)
+# November 2, 2022 (Wednesday)
   * **_Attendees_**: Bhavnoor, Raquib, Nagham, Nidal, Gokul, Hitarth
 
   * Bhavnoor:
-    * Defined database schema with Gokul
-    * Busy with midterms, will continue working on assigned items
+    * Added ShoppingList Activity
+    * Refactoring Ingredient and ShoppingList activity
   * Raquib: 
-    * Finished AddIngredientFragment for Ingredient Storage with minor fixes
-    * Busy with midterms, will continue working on assigned items
+    * XML Files for shopping list with checkbox
+    * Work on getting Items from backend in ShoppingList
   * Nagham:
-    * Cleaned up AddRecipe, made some crop image changes
+    * Fixed BestBefore Date when viewing Ingredient, connected the backend
+    * Will start looking into FireStore functionality
   * Nidal:
-    * Added navigation bar with basic layout
-    * Will change activity files to reflect the navbar
+    * Added instructions in Recipe
+    * Will keep working on fixing MealPlanner
   * Gokul:
-    * Improved on the View/Edit Recipe
-    * Will add Modify Recipe functionality
+    * Added backend for Recipe Activity, completed ModifyRecipe functionality
+    * Will look into fixing image for recipe
   * Hitarth:
-    * Corrections to AddIngredientFragment
-    * Busy with midterms, will continue working on assigned items
+    * Implemented Add Meal functionality, changes to IngredientAdapter
+    * Will start MealDay Unit Tests
 
-# October 27, 2022 (Thursday)
+# November 3, 2022 (Thursday)
   * **_Attendees_**: Bhavnoor, Raquib, Nagham, Nidal, Gokul, Hitarth
-  ### Note: Everyone to review previous tasks, and ensure correct functionality
+
+  * Bhavnoor:
+    * Added DeleteIngredient functionality, UI Testing for IngredientStorage
+    * Will work on JavaDocs, updating sprint documents
+  * Raquib: 
+    * Adding UI Testing for Shopping List, Java Docs
+    * Work on getting Items from backend in ShoppingList
+  * Nagham:
+    * Added FireStore functionality
+    * Will do UI testing for recipes, backend for Recipes
+  * Nidal:
+    * Trying to fix meal planner
+    * Will keep working on fixing MealPlanner
+  * Gokul:
+    * Backend ModifyRecipe functionality
+    * Will connect RecipeActivity to firebase, modify fragments in ModifyRecipe
+  * Hitarth:
+    * Worked on consolidating UMLs
+    * Will continue working on fixing MealDays, UMLs
+
+# November 4, 2022 (Friday)
+  * **_Attendees_**: Bhavnoor, Raquib, Nagham, Nidal, Gokul, Hitarth
+  ### Note: Wrapping up the submission for Project Part 3 Submission
