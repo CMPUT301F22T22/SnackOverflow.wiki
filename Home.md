@@ -40,7 +40,7 @@ Hitarth | hitarth
 
    * Sprint 2
       * [Sprint Planning](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-2-Planning)
-      * Daily Standups
+      * [Daily Standups](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-2-Daily-Standups)
       * Sprint Review & Retrospective
 
 
