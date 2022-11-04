@@ -1,4 +1,4 @@
-_**Date:**_ October 25, 2022 (Tuesday)
+_**Date:**_ November 1, 2022 (Tuesday)
 # Attendees
 - [x] Bhavnoor Kaur
 - [x] Gokul Sivadasan
