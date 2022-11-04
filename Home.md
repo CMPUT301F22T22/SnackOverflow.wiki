@@ -29,8 +29,7 @@ Hitarth | hitarth
 * Part 3
    * [Product Backlog](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Product-Backlog)
    * [User Interface Mockups and Storyboard Sequence](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
-   * [Object-Oriented Analysis]
-
+   * [Object-Oriented Analysis UML Diagrams](https://lucid.app/lucidchart/6f386623-a239-4a36-b756-1e9c8a9b0c36/edit?invitationId=inv_bdba08fd-dbcb-4329-9796-ab74de66f23e&page=HWEp-vi-RSFO#)
 
 # Sprints
    * Sprint 1 (October 3, 2022 - October 7, 2022)
