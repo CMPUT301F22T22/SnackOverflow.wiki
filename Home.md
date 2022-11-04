@@ -33,33 +33,29 @@ Hitarth | hitarth
 
 
 # Sprints
-   * Sprint 1 (October 3, 2022 - October 7, 2022)
+   * Sprint 1 (October 5, 2022 - October 11, 2022)
       * [Sprint Planning](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-1---Planning)
       * [Daily Standups](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Daily-Standups---Sprint-1)
       * [Sprint Review & Retrospective](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-1-Review-and-Retrospective)
 
-   * Sprint 2 (October 10, 2022 - October 14, 2022)
+   * Sprint 2 (October 12, 2022 - October 18, 2022)
       * [Sprint Planning](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-2-Planning)
       * [Daily Standups](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-2-Daily-Standups)
       * [Sprint Review & Retrospective](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-2-Review-&-Retrospective)
 
-   * Sprint 3 (October 17, 2022 - October 21, 2022)
+   * Sprint 3 (October 19, 2022 - October 25, 2022)
       * [Sprint Planning](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-3-Planning)
       * [Daily Standups](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-3-Daily-Standups)
       * [Sprint Review & Retrospective](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-3-Review-&-Restrospective)
 
-   * Sprint 4 (October 24, 2022 - October 28, 2022)
+   * Sprint 4 (October 26, 2022 - November 1, 2022)
       * [Sprint Planning](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-2-Planning)
       * [Daily Standups](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-2-Daily-Standups)
       * [Sprint Review & Retrospective](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-2-Review-&-Retrospective)
 
-   * Sprint 5 (October 31, 2022 - November 4, 2022)
+   * Sprint 5 (November 2, 2022 - November 8, 2022)
       * [Sprint Planning](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-2-Planning)
       * [Daily Standups](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-2-Daily-Standups)
       * [Sprint Review & Retrospective](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-2-Review-&-Retrospective)
-
-
-
-
 
 
