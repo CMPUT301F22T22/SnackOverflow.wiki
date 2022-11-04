@@ -1,4 +1,4 @@
-# October 12, 2022 (Wednesday)
+# October 10, 2022 (Monday)
   * **_Attendees_**: Bhavnoor, Raquib, Nagham, Nidal, Gokul, Hitarth
 
   * Bhavnoor:
@@ -21,7 +21,7 @@
     * will continue to formulate stories for the Backlog
 
 
-# October 13, 2022 (Thursday)
+# October 11, 2022 (Tuesday)
   * **_Attendees_**: Bhavnoor, Raquib, Nagham, Nidal, Gokul, Hitarth
 
   * Bhavnoor:
@@ -43,7 +43,7 @@
     * created the Product Backlog and added the basic user stories
     * will set up the size and the risk levels
 
-# October 14, 2022 (Friday)
+# October 12, 2022 (Wednesday)
   * **_Attendees_**: Bhavnoor, Raquib, Nagham, Nidal, Gokul, Hitarth
 
   * Bhavnoor:
@@ -65,7 +65,7 @@
     * defined the user stories completely
     * to define the midway checkpoint
 
-# October 15, 2022 (Saturday)
+# October 13, 2022 (Thursday)
   * **_Attendees_**: Bhavnoor, Raquib, Nagham, Nidal, Gokul, Hitarth
 
   * Bhavnoor:
@@ -86,3 +86,8 @@
   * Hitarth:
     * Product Backlog complete
     * will make changes according to the reviews
+
+# October 14, 2022 (Friday)
+  * **_Attendees_**: Bhavnoor, Raquib, Nagham, Nidal, Gokul, Hitarth
+
+  * Everything completed and submitted
