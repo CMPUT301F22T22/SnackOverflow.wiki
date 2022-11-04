@@ -26,3 +26,25 @@ Hitarth | hitarth
    * [Product Backlog](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Product-Backlog)
    * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
    * [Object-Oriented Analysis: CRC cards](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Object-Oriented-Analysis:-CRC-Cards)
+* Part 3
+   * [Product Backlog](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Product-Backlog)
+   * [User Interface Mockups and Storyboard Sequence]
+   * [Object-Oriented Analysis]
+
+
+# Sprints
+   * Sprint 1
+      * Sprint Planning
+      * Daily Standups
+      * Sprint Review
+      * Sprint Retrospective
+
+   * Sprint 2
+      * Sprint Planning
+      * Daily Standups
+      * Sprint Review
+      * Sprint Retrospective
+
+
+
+
