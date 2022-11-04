@@ -27,7 +27,7 @@ Hitarth | hitarth
    * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
    * [Object-Oriented Analysis: CRC cards](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Object-Oriented-Analysis:-CRC-Cards)
 * Part 3
-   * [Product Backlog](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Product-Backlog)
+   * [Product Backlog](https://github.com/orgs/CMPUT301F22T22/projects/1)
    * [User Interface Mockups and Storyboard Sequence](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
    * [Object-Oriented Analysis UML Diagrams](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Part-3:-UML-Diagrams)
 
