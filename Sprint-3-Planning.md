@@ -28,5 +28,11 @@ October 17, 2022 - October 21, 2022
    * Bhavnoor
 5. Add Ingredient
    * Raquib
-6. Recipe
-   * Gokul, Nidal, Nagham, Hitarth
+6. Recipe Class
+   * Nidal
+7. Recipe Storage Activity
+   * Nidal
+8. Initializing AddRecipe Activity
+   * Nagham
+9. Setting up Firestore
+   * Gokul
