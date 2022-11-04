@@ -1,4 +1,20 @@
-Attendees
-- [ ] Bhavnoor Kaur
-- [ ] Gokul Sivadasan
-- [ ] Hitarth Godhani
+# Attendees
+- [x] Bhavnoor Kaur
+- [x] Gokul Sivadasan
+- [x] Hitarth Kothari
+- [x] Nidal Naseem
+- [x] Nagham Hesham Mohamed Hassan Eldegwy
+- [x] Raquib Khan Lavani
+
+# Time Frame
+October 3, 2022 - October 9, 2022
+
+# Discussion
+* Start on the Product Backlog by making user stories
+* Discuss UI layout and elements, finalize the template and design
+* Discussion on what classes we need to have for the classes
+
+# Sprint Plan and Assignments
+
+1. 
+
