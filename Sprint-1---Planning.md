@@ -10,11 +10,12 @@
 October 3, 2022 - October 9, 2022
 
 # Discussion
-* Start on the Product Backlog by making user stories
+* Start on the Product Backlog by elaborating and discussing about the user stories
 * Discuss UI layout and elements, finalize the template and design
 * Discussion on what classes we need to have for the classes
 
 # Sprint Plan and Assignments
 
-1. 
+Discussion of all the above listed points and deciding on the design of the app overall 
+ * Assignment: Everyone
 
