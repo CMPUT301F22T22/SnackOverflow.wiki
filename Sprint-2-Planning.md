@@ -1,4 +1,4 @@
-Date: October 9, 2022
+Date: October 11, 2022
 
 # Attendees
 - [x] Bhavnoor Kaur
@@ -9,7 +9,7 @@ Date: October 9, 2022
 - [x] Raquib Khan Lavani
 
 # Time Frame
-October 10, 2022 - October 14, 2022
+October 12, 2022 - October 18, 2022
 
 # Discussion
 * Create a Github Project to start on the Product Backlog
