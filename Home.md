@@ -33,7 +33,7 @@ Hitarth | hitarth
 
 
 # Sprints
-   * Sprint 1
+   * Sprint 1 (October 3, 2022 - October 9, 2022)
       * [Sprint Planning](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-1---Planning)
       * [Daily Standups](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Daily-Standups---Sprint-1)
       * [Sprint Review & Retrospective](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-1-Review-and-Retrospective)
