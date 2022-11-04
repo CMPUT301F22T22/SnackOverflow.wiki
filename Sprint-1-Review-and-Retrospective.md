@@ -18,7 +18,7 @@ _**Date:**_ October 7, 2022 (Friday)
 * Discussion on Product backlog: Done
   * defined risk levels and story size, discussed all the user stories
 
-Takeaways: 
+# Takeaways: 
 
 * Defined User Stories for all the things to be done for Part 2
 * Team to split up and take on different sections and coordinate through daily stand ups
