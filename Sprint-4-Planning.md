@@ -9,30 +9,23 @@ Date: October 24, 2022
 - [x] Raquib Khan Lavani
 
 # Time Frame
-October 25, 2022 - October 30, 2022
+October 24, 2022 - October 28, 2022
 
 # Discussion
-* Everyone busy with the midterms this week, most of the work to be done on the weekend
-* Initialize the Repo
-* Start with Ingredient Storage and Recipe functionality
+* We need more people to work on Recipe
+* Changes need to be made for AddIngredient
 
 # Sprint Plan and Assignments
 
-1. Initializing the repo: 
+1. Add RecipeIngredientFragment: 
+   * Hitarth, Nagham
+2. AddIngredient Fragment for Ingredient Storage:
    * Raquib
-2. Ingredient Class:
-   * Raquib
-3. Ingredient Storage Activity
-   * Bhavnoor
-4. Designing the XML files (layout)
-   * Bhavnoor
-5. Add Ingredient
-   * Raquib
-6. Recipe Class
+3. Testing for Recipe Activity
    * Nidal
-7. Recipe Storage Activity
+4. Navigation Bar Basic Layout
    * Nidal
-8. Initializing AddRecipe Activity
-   * Nagham
-9. Setting up Firestore
+5. View/Edit Recipe
    * Gokul
+6. View Ingredient, Database Schema
+   * Bhavnoor
