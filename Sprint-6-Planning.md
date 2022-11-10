@@ -1,4 +1,4 @@
-Date: October 24, 2022
+Date: November 5, 2022
 
 # Attendees
 - [x] Bhavnoor Kaur
@@ -9,32 +9,23 @@ Date: October 24, 2022
 - [x] Raquib Khan Lavani
 
 # Time Frame
-October 31, 2022 - November 4, 2022
+November 5, 2022 - November 11, 2022
 
 # Discussion
-* MealPlan and ShoppingList need to start asap
-* Need to connect to firebase
-* Complete UI Testing, Unit Testing
+1. [Primary issue] Meal Plan having errors: Clicking dropdown crashes it. Possibly because we changed from expandable list adapter to base expandable list adapter.
+2. Do we need to plan more than a week ahead in MealPlanner?
+3. Are we done with adding ingredient to meal?
+4. How do we add ingredients and recipes (both) to MealPlanner?
+
 
 # Sprint Plan and Assignments
+1. Raquib
+Shopping List sorting, Ingredient Storage sorting
+2. Bhavnoor
+Ingredient Editing
+3. Nidal, Hitarth
+Remove edit functionality, fix bugs, add ingredients to meal plan
+4. Gokul, Nagham
+Recipe Sorting, UI testing
 
-1. Add to shopping list, view shopping list, check off items from shoppingList: 
-   * Bhavnoor, Raquib
-2. JavaDocs:
-   * Raquib, Bhavnoor, Hitarth
-3. Testing
-   * Raquib, Bhavnoor, Nagham
-4. Update Sprint Documents
-   * Bhavnoor, Raquib
-5. Delete Ingredient from Ingredient Storage
-   * Bhavnoor, Nagham
-6. Meal Planning, Adding Meals
-   * Nidal, Hitarth, Nagham
-7. Integration with Backend
-   * Gokul, Nagham
-8. UML Diagrams
-   * Nagham, Raquib, Bhavnoor, Hitarth, Gokul, Nidal
-9. Deleting/Editing a Recipe
-   * Gokul, Hitarth
-10. Deleting Ingredient from Recipe:
-   * Gokul, Hitarth
+
