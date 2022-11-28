@@ -16,7 +16,8 @@
 
 ### Storyboard sequence for recipes (Part 2 of 4)
 
-<img width="1051" alt="Screen Shot 2022-10-14 at 3 31 23 PM" src="https://user-images.githubusercontent.com/66289290/195947320-219e59cf-0c86-4bf2-be94-b26ca52afeb9.png">
+<img width="1118" alt="Screenshot 2022-11-28 at 3 51 23 PM" src="https://user-images.githubusercontent.com/66289290/204397586-116ed139-5bbb-42cc-a5ad-2c2028af2a44.png">
+
 
 ### Storyboard sequence for meal plan (Part 3 of 4)
 
