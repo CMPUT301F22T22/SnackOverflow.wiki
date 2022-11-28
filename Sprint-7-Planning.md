@@ -1,4 +1,4 @@
-Date: October 24, 2022
+Date: November 14, 2022
 
 # Attendees
 - [x] Bhavnoor Kaur
@@ -9,23 +9,22 @@ Date: October 24, 2022
 - [x] Raquib Khan Lavani
 
 # Time Frame
-October 24, 2022 - October 28, 2022
+November 14, 2022 - November 18, 2022
 
 # Discussion
-* We need more people to work on Recipe
-* Changes need to be made for AddIngredient
+1. Root cause of meal plan having errors has been found
+2. [Primary Priority] Get meal plan up and running
+3. We can add ingredients to MealPlanner by wrapping them as a recipe
 
 # Sprint Plan and Assignments
 
-1. Add RecipeIngredientFragment: 
-   * Hitarth, Nagham
-2. AddIngredient Fragment for Ingredient Storage:
+1. Design a way to compare meal plan ingredients to ingredient storage
    * Raquib
-3. Testing for Recipe Activity
-   * Nidal
-4. Navigation Bar Basic Layout
-   * Nidal
-5. View/Edit Recipe
-   * Gokul
-6. View Ingredient, Database Schema
+2. Modify ingredient frontend and backend
    * Bhavnoor
+3. Resolve image ID issue in Recipe Class
+   * Gokul
+4. Debug meal plan
+   * Nidal, Hitarth
+5. Add ingredient to meal plan
+   * Hitarth
