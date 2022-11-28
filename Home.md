@@ -67,14 +67,10 @@ Hitarth | hitarth
       * [Daily Standups](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-7-Daily-Standups)
       * [Sprint Review & Retrospective](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-7-Review-&-Retrospective)
 
-   * Sprint 8 (November 21, 2022 - November 25, 2022)
+   * Sprint 8 (November 21, 2022 - November 28, 2022)
       * [Sprint Planning](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-8-Planning)
       * [Daily Standups](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-8-Daily-Standups)
       * [Sprint Review & Retrospective](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-8-Review-&-Retrospective)
 
-   * Sprint 9 (November 25, 2022 - November 28, 2022)
-      * [Sprint Planning](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-9-Planning)
-      * [Daily Standups](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-9-Daily-Standups)
-      * [Sprint Review & Retrospective](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-9-Review-&-Retrospective)
 
 
