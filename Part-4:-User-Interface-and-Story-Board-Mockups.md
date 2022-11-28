@@ -12,7 +12,7 @@
 
 ### Storyboard sequence for ingredient storage (Part 1 of 4)
 
-<img width="817" alt="Screen Shot 2022-10-14 at 3 34 08 PM" src="https://user-images.githubusercontent.com/66289290/195947587-c94d1491-c7b2-4450-b116-4a348972f068.png">
+<img width="1159" alt="Screenshot 2022-11-28 at 3 35 38 PM" src="https://user-images.githubusercontent.com/66289290/204395539-32258310-0d73-41af-a96c-aaee7d4ae23e.png">
 
 ### Storyboard sequence for recipes (Part 2 of 4)
 
