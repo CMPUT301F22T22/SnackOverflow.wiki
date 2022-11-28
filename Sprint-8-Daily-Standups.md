@@ -1,25 +1,25 @@
-### Note: Midterms week, catching up with assigned tasks on the weekend
-# October 21, 2022 (Friday)
+### Note: Very important sprint, need to round up submission
+# November 21, 2022 (Monday)
   * **_Attendees_**: Bhavnoor, Raquib, Nagham, Nidal, Gokul, Hitarth
 
   * Bhavnoor:
-    * Blocked by initialization of project
-    * will start on the shopping list design
+    * Progress on modify ingredient
+    * Will wrap it up soon
   * Raquib: 
-    * Initialized empty activity project (SnackOverflow)
-    * Will start working on Ingredient Class
+    * Fixing 'Raquib' branch to reflect master
+    * Working on shopping list crash due to change in meal plan schema
   * Nagham:
-    * Blocked by initialization of project 
-    * Will start looking into AddRecipe Activity
+    * Look into modify recipe UI
+    * Progress on Image ID issue
   * Nidal:
-    * Blocked by initialization of project
+    * Working on meal plan interface
     * Will start on the Recipe Class
   * Gokul:
-    * Fixed initial project which was initialized by Raquib (it had errors)
-    * Will look at the database schema
+    * Changes to SortComparator
+    * Progress on Image ID issue
   * Hitarth:
-    * Blocked by initialization of project
-    * Will start looking into add ingredient to Recipe
+    * Modified ingredients preview
+    * Will look into meal plan
 
 
 # October 22, 2022 (Saturday)
