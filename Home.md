@@ -31,6 +31,11 @@ Hitarth | hitarth
    * [User Interface Mockups and Storyboard Sequence](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Part-3:-User-Interface-and-Story-Board-Mockups)
    * [Object-Oriented Analysis UML Diagrams](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Part-3:-UML-Diagrams)
 
+* Part 3
+   * [Product Backlog](https://github.com/orgs/CMPUT301F22T22/projects/1)
+   * [User Interface Mockups and Storyboard Sequence](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Part-4:-User-Interface-and-Story-Board-Mockups)
+   * [Object-Oriented Analysis UML Diagrams](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Part-4:-UML-Diagrams)
+
 # Sprints
    * Sprint 1 (October 3, 2022 - October 7, 2022)
       * [Sprint Planning](https://github.com/CMPUT301F22T22/SnackOverflow/wiki/Sprint-1---Planning)
