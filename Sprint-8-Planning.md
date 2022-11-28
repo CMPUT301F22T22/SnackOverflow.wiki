@@ -9,23 +9,23 @@ Date: October 24, 2022
 - [x] Raquib Khan Lavani
 
 # Time Frame
-October 24, 2022 - October 28, 2022
+November 21, 2022 - November 28, 2022
 
 # Discussion
-* We need more people to work on Recipe
-* Changes need to be made for AddIngredient
+* [Urgent Priority] Fix Shopping List according to Meal Plan changes. It is crashing.
+* [Urgent Priority] Fix Meal Plan backend, UI.
+* Code needs refactoring
+* UI and Unit Testing needs to be done for all classes
 
 # Sprint Plan and Assignments
 
-1. Add RecipeIngredientFragment: 
-   * Hitarth, Nagham
-2. AddIngredient Fragment for Ingredient Storage:
-   * Raquib
-3. Testing for Recipe Activity
-   * Nidal
-4. Navigation Bar Basic Layout
-   * Nidal
-5. View/Edit Recipe
-   * Gokul
-6. View Ingredient, Database Schema
-   * Bhavnoor
+1. Shopping List, Error Handling
+  * Raquib
+2. Refactoring Code, Sort Comparator, Unit test for Ingredient Storage
+  * Bhavnoor
+3. UI Testing
+  * Nagham
+4. Fixing Meal Plan
+  * Nidal, Hitarth
+5. UI Changes, Recipe Image issue
+  * Gokul
