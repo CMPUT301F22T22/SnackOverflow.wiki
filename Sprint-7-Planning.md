@@ -27,4 +27,4 @@ November 14, 2022 - November 18, 2022
 4. Debug meal plan
    * Nidal, Hitarth
 5. Add ingredient to meal plan
-   * Hitarth
+   * Nidal
