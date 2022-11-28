@@ -14,11 +14,12 @@ November 14, 2022 - November 18, 2022
 # Discussion
 1. Root cause of meal plan having errors has been found
 2. [Primary Priority] Get meal plan up and running
+3. Shopping List may crash because of meal plan changes
 3. We can add ingredients to MealPlanner by wrapping them as a recipe
 
 # Sprint Plan and Assignments
 
-1. Design a way to compare meal plan ingredients to ingredient storage
+1. Design a way to compare meal plan ingredients to ingredient storage for shopping list
    * Raquib
 2. Modify ingredient frontend and backend
    * Bhavnoor
