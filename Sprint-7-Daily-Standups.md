@@ -1,49 +1,60 @@
 ### Note: Midterms week, catching up with assigned tasks on the weekend
-# October 21, 2022 (Friday)
+# November 11, 2022 (Friday)
   * **_Attendees_**: Bhavnoor, Raquib, Nagham, Nidal, Gokul, Hitarth
 
   * Bhavnoor:
-    * Blocked by initialization of project
-    * will start on the shopping list design
+    * Working on modifying ingredient in database
+    * Will implement sorting to ingredient storage
   * Raquib: 
-    * Initialized empty activity project (SnackOverflow)
-    * Will start working on Ingredient Class
+    * Working on shopping list comparator logic
+    * Will implement sorting to shopping list
   * Nagham:
-    * Blocked by initialization of project 
-    * Will start looking into AddRecipe Activity
+    * Debugging Recipe StorageException issue
+    * Will start UI tests for every activity
   * Nidal:
-    * Blocked by initialization of project
-    * Will start on the Recipe Class
+    * Meal plan not crashing
+    * Will work on adding and deleting meal plan items
   * Gokul:
-    * Fixed initial project which was initialized by Raquib (it had errors)
-    * Will look at the database schema
+    * Handling image ID issue in Recipe
+    * Will look into making a common sorting class
   * Hitarth:
-    * Blocked by initialization of project
-    * Will start looking into add ingredient to Recipe
+    * Removed edit
+    * Will change how date is displayed in meal planner
 
 
-# October 22, 2022 (Saturday)
+# November 14, 2022 (Monday)
   * **_Attendees_**: Bhavnoor, Raquib, Nagham, Nidal, Gokul, Hitarth
   ### Note: Working on previous items, and midterms
 
-# October 23, 2022 (Sunday)
-  * **_Attendees_**: Bhavnoor, Raquib, Nagham, Nidal, Gokul, Hitarth
-
-  * Bhavnoor:
-    * Added IngredientStorage Activity and View Ingredient functionality
-    * Will fix minor errors with view ingredient
+* Bhavnoor:
+    * Continue working on modifying ingredient in database
+    * Making Storyboard Sequences up to date
   * Raquib: 
-    * Added Ingredient Class
-    * Will finalize XML for the Add Ingredient Fragment, minor changes to Ingredient Class
+    * Continue working on sort comparator logic
+    * Making CRC Cards up to date
   * Nagham:
-    * Added AddRecipe Activity and XML files
-    * Will make some design modifications
+    * Debugging Recipe StorageException issue
+    * Will start UI tests for every activity
   * Nidal:
-    * Added Recipe Class, added recipe activity
-    * Will make layout file changes
+    * Meal plan not crashing
+    * Will work on adding and deleting meal plan items
   * Gokul:
-    * Defined the initial database schema
-    * Will share it with the team
+    * Handling image ID issue in Recipe
+    * Making CRC Cards up to date
   * Hitarth:
-    * Added category to Ingredient class
-    * Will look into UML Class Diagrams
+    * Removed edit
+    * Will change how date is displayed in meal planner
+
+# November 15, 2022 (Tuesday)
+  * **_Attendees_**: Bhavnoor, Raquib, Nagham, Nidal, Gokul, Hitarth
+  ### Continue working on assigned tasks
+
+# November 16, 2022 (Wednesday)
+  * **_Attendees_**: Bhavnoor, Raquib, Nagham, Nidal, Gokul, Hitarth
+  * Gokul:
+    * Adding basic sorting class
+  ### Continue working on assigned tasks
+
+# November 17, 2022 (Thursday)
+  * **_Attendees_**: Bhavnoor, Raquib, Nagham, Nidal, Gokul, Hitarth
+  ### Continue working on assigned tasks
