@@ -20,7 +20,7 @@
 
 ### Storyboard sequence for meal plan (Part 3 of 4)
 
-<img width="1116" alt="Screen Shot 2022-10-14 at 3 35 34 PM" src="https://user-images.githubusercontent.com/66289290/195947677-088506d5-c3a2-4c66-a97f-cb33cc237f59.png">
+<img width="1384" alt="Screenshot 2022-11-28 at 3 47 43 PM" src="https://user-images.githubusercontent.com/66289290/204397155-6d2fe1a5-881a-4ac8-b9d4-0905be043f79.png">
 
 ### Storyboard sequence for shopping list (Part 4 of 4)
 
