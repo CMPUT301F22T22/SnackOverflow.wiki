@@ -139,10 +139,13 @@
     * Finished Ingredient Storage error handling
   * Nagham:
     * Finished ShoppingList UI Testing
-    * Working on MealPlan UI Testing, Recipe edits
+    * Setup Github Actions, Recipe edits
   * Nidal:
     * UI Changes for meal planner
-    * Will continue working on meal plan
+    * Setup Github Actions
   * Gokul:
     * Added splash screen for app
     * Working on UI testing
+
+# November 28, 2022 (Monday)
+### Rounding up submission. Everyone working on writing unit tests, java docs, and testing the app
